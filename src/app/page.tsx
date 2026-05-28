@@ -193,7 +193,7 @@ export default function LandingPage() {
           id: "p5",          name: "تلفاز ذكي 4K الترا HD",          price: "3500 درهم",          imageSrc: "http://img.b2bpic.net/free-photo/neoclassical-style-interior-design-with-decor-furnishings_23-2151199423.jpg",          imageAlt: "تلفاز ذكي 4K الترا HD"
         },
         {
-          id: "p6",          name: "سماعة بلوتوث محمولة",          price: "180 درهم",          imageSrc: "http://img.b2bpic.net/free-photo/company-friends-having-fun-together-park-listening-music_285396-11157.jpg",          alt: "سماعة بلوتوث محمولة"
+          id: "p6",          name: "سماعة بلوتوث محمولة",          price: "180 درهم",          imageSrc: "http://img.b2bpic.net/free-photo/company-friends-having-fun-together-park-listening-music_285396-11157.jpg",          imageAlt: "سماعة بلوتوث محمولة"
         }
       ]}
       title="اكتشف أحدث المنتجات"
